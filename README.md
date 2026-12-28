@@ -21,4 +21,10 @@ Overall, our blockchain crowdfunding app solves several problems that exist in t
 6) Tailwind
 7) Vercel
 
-Git URL : https://github.com/0xDhruvang/RaiseRocket
+## Reading a campaign on chain
+
+Start with [CampaignFactory.createCampaign](contracts/Campaign.sol). Each campaign gets its own contract address. The `campaignCreated` event includes that address, the owner and the target. To follow one fundraiser, look for `donated` events at its campaign address.
+
+The target is a stopping condition. A donation that crosses the target goes through in full. Later donations are rejected.
+
+Dhruvang Choudhari’s project notes · [What happens when a donation exceeds the goal?](https://www.dhruvang.me/story#raise-rocket)
