@@ -1,0 +1,15 @@
+cff-version: 1.2.0
+message: If you use this software, please cite it and include the commit you used.
+type: software
+title: RaiseRocket
+authors:
+- family-names: Karkera
+  given-names: Tushar
+  website: https://github.com/TusharKarkera22
+- family-names: Choudhari
+  given-names: Dhruvang
+  orcid: https://orcid.org/0009-0001-6069-9410
+  website: https://www.dhruvang.me/
+abstract: A Polygon crowdfunding application with a separate smart contract for each campaign.
+repository-code: https://github.com/0xDhruvang/RaiseRocket
+url: https://www.dhruvang.me/story#raise-rocket
